@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gbadegeshin Nifemi Ayomide - Full Stack Developer</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom styles to ensure 'Inter' font and smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a;
+            /* Dark background */
+            color: #f0f0f0;
+            /* Light text */
+        }
+
+        /* Custom gradient for hero elements */
+        .gradient-text {
+            background-image: linear-gradient(to right, #6d28d9, #9333ea);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .section-header {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+
+        .section-header::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 50%;
+            height: 4px;
+            background: #a855f7;
+            /* Violet color */
+            border-radius: 9999px;
+        }
+
+        .card-bg {
+            background-color: #262626;
+            border: 1px solid #333;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        /* Added hover effect to make the portfolio items more reactive */
+        .card-bg:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3), 0 0 0 3px #9333ea;
+            /* Added violet glow */
+        }
+
+        /* Style for active tab in Resume section */
+        .tab-button.active {
+            border-bottom-color: #a855f7;
+            color: #a855f7;
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-[#1a1a1a]/95 backdrop-blur-sm shadow-md border-b border-[#333]">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold gradient-text">GBADEGESHIN N. A.</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-violet-400 transition">HOME</a>
+                <a href="#services" class="hover:text-violet-400 transition">WHAT I DO</a>
+                <a href="#portfolio" class="hover:text-violet-400 transition">PORTFOLIO</a>
+                <a href="#resume" class="hover:text-violet-400 transition">RESUME</a>
+                <a href="#contact" class="hover:text-violet-400 transition">CONTACT</a>
+            </div>
+            <!-- WhatsApp Contact Button (Mobile visible) -->
+            <a href="https://wa.me/2348086143536" target="_blank"
+                class="md:hidden text-white bg-green-500 hover:bg-green-600 transition p-2 rounded-full shadow-lg">
+                <i data-lucide="message-square" class="w-5 h-5"></i>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+        <div class="flex flex-col lg:flex-row items-center lg:space-x-12">
+            <!-- Left Content -->
+            <div class="lg:w-3/5 text-center lg:text-left mb-12 lg:mb-0">
+                <p class="text-violet-400 font-semibold text-lg mb-2">WELCOME TO MY WORLD</p>
+                <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-4">
+                    Hi, I'm <span class="gradient-text">Gbadegeshin Nifemi Ayomide</span>,
+                </h1>
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-300 mb-8">
+                    a Full Stack Web Developer.
+                </h2>
+                <p class="text-gray-400 max-w-lg mx-auto lg:mx-0 mb-8">
+                    I am a passionate Full Stack Web Developer who thrives on creating complete, robust, and beautiful
+                    digital solutions. I transform ideas into scalable websites and applications, focusing on creating
+                    seamless user interfaces. Let's create your next successful project!
+                </p>
+
+                <!-- Social Icons & WhatsApp -->
+                <div class="flex flex-wrap justify-center lg:justify-start space-x-4 space-y-2 mt-8">
+                    <span class="text-sm font-medium text-gray-400 self-center">FIND WITH ME:</span>
+                    <!-- WhatsApp Icon -->
+                    <a href="https://wa.me/2348086143536" target="_blank"
+                        class="w-10 h-10 flex items-center justify-center rounded-full bg-green-600 hover:bg-green-700 transition shadow-lg"
+                        title="Message me on WhatsApp">
+                        <i data-lucide="message-square" class="w-5 h-5 text-white"></i>
+                    </a>
+                    <!-- GitHub Icon -->
+                    <a href="https://github.com/niffy-blip" target="_blank"
+                        class="w-10 h-10 flex items-center justify-center rounded-full bg-[#262626] border border-[#333] hover:bg-violet-600 transition"
+                        title="My GitHub Profile"><i data-lucide="github" class="w-5 h-5 text-gray-300"></i></a>
+
+                </div>
+            </div>
+
+            <!-- Right Image -->
+            <div class="lg:w-2/5 relative">
+                <!-- Using a placeholder image matching the aspect ratio and dark theme -->
+                <img src="pic.png" alt="">
+                 
+            </div>
+        </div>
+    </section>
+
+    <!-- What I Do (Services) Section -->
+    <section id="services" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <header class="section-header">
+            <p class="text-sm font-medium text-violet-400 mb-2">FEATURES</p>
+            <h2 class="text-4xl font-bold">What I Do</h2>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-10">
+
+            <!-- Service Card 1: Web Application Development (Updated Title) -->
+            <div class="card-bg p-8 rounded-xl">
+                <i data-lucide="code" class="w-8 h-8 text-violet-400 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-3">Web Application Development</h3>
+                <p class="text-gray-400 text-sm">Building complete, end-to-end web applications with a focus on
+                    cutting-edge UI/UX and data presentation.</p>
+            </div>
+
+            <!-- Service Card 2: Frontend Development (Existing) -->
+            <div class="card-bg p-8 rounded-xl">
+                <i data-lucide="layers" class="w-8 h-8 text-violet-400 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-3">Frontend Development</h3>
+                <p class="text-gray-400 text-sm">Crafting responsive, beautiful, and interactive user interfaces with
+                    React, Vue, or Angular, and Tailwind CSS.</p>
+            </div>
+
+            <!-- Service Card 3: Deployment & DevOps (Moved up) -->
+            <div class="card-bg p-8 rounded-xl">
+                <i data-lucide="server" class="w-8 h-8 text-violet-400 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-3">Deployment & Hosting</h3>
+                <p class="text-gray-400 text-sm">Setting up cloud infrastructure (AWS/Azure/Firebase) for reliable
+                    hosting and continuous deployment.</p>
+            </div>
+
+            <!-- Service Card 4: UI/UX Consulting (Existing) -->
+            <div class="card-bg p-8 rounded-xl">
+                <i data-lucide="palette" class="w-8 h-8 text-violet-400 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-3">UI/UX Consulting</h3>
+                <p class="text-gray-400 text-sm">Focusing on user-centered design principles to deliver intuitive and
+                    highly engaging digital experiences.</p>
+            </div>
+
+            <!-- Service Card 5: Website Maintenance (Existing) -->
+            <div class="card-bg p-8 rounded-xl">
+                <i data-lucide="shield-check" class="w-8 h-8 text-violet-400 mb-4"></i>
+                <h3 class="text-xl font-semibold mb-3">Website Maintenance</h3>
+                <p class="text-gray-400 text-sm">Providing ongoing support, security patching, and feature enhancements
+                    for long-term stability.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Portfolio Section (Now only two projects) -->
+    <section id="portfolio" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <header class="section-header">
+            <p class="text-sm font-medium text-violet-400 mb-2">VISIT MY PORTFOLIO</p>
+            <h2 class="text-4xl font-bold">My Recent Work</h2>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10">
+            <!-- Portfolio Item 1: Tinex Vendor (Specific Project 1) -->
+            <a href="https://niffy-blip.github.io/tinex-vendor/" target="_blank"
+                class="block card-bg rounded-xl overflow-hidden group">
+               <img src="Screenshot 2025-11-14 151317.png" alt="">
+                    
+                <div class="p-5">
+                    <p class="text-sm text-gray-400">Vendor Platform | Live Project</p>
+                    <h3 class="text-xl font-semibold mt-1 group-hover:text-violet-400 transition">Tinex Vendor
+                        Management System</h3>
+                    <p class="text-xs text-gray-500 mt-2">Click to visit the live website.</p>
+                </div>
+            </a>
+
+            <!-- Portfolio Item 2: Goals Academy (Specific Project 2) -->
+            <a href="https://niffy-blip.github.io/goals-academy-live/" target="_blank"
+                class="block card-bg rounded-xl overflow-hidden group">
+               <img src="Screenshot 2025-11-14 151155.png" alt="">
+                   
+                <div class="p-5">
+                    <p class="text-sm text-gray-400">Football Acaddemy / Sport | Live Project</p>
+                   
+                    <p class="text-xs text-gray-500 mt-2">Click to visit the live website.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- My Resume Section -->
+    <section id="resume" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <header class="section-header">
+            <p class="text-sm font-medium text-violet-400 mb-2">EXPERIENCE</p>
+            <h2 class="text-4xl font-bold">My Resume</h2>
+        </header>
+
+        <div class="mt-10">
+            <!-- Resume Navigation (Tabs) -->
+            <div class="flex flex-col md:flex-row border-b border-[#333] mb-8">
+                <!-- Using inline JavaScript for simple tab switching in a single file -->
+                <button onclick="showResumeContent('education')"
+                    class="tab-button active text-lg font-medium py-3 px-6 border-b-4 border-violet-500 text-violet-400 transition hover:text-violet-300">
+                    Education Quality
+                </button>
+                <button onclick="showResumeContent('experience')"
+                    class="tab-button text-lg font-medium py-3 px-6 border-b-4 border-transparent text-gray-400 hover:text-violet-400 transition">
+                    Job Experience
+                </button>
+                <button onclick="showResumeContent('skills')"
+                    class="tab-button text-lg font-medium py-3 px-6 border-b-4 border-transparent text-gray-400 hover:text-violet-400 transition">
+                    Development Skills
+                </button>
+            </div>
+
+            <!-- Resume Content Container -->
+            <div id="resume-container">
+
+                <!-- Education Content (Updated to 2025) -->
+                <div id="education" class="resume-content grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div class="space-y-8">
+                        <div class="card-bg p-6 rounded-xl border-l-4 border-violet-500">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-semibold">Web Development & Software Engineering</h3>
+                                <span class="text-sm text-violet-400 bg-violet-900/50 px-3 py-1 rounded-full">2024 -
+                                    2025</span>
+                            </div>
+                            <p class="text-gray-400 text-sm">Citichoice Institute</p>
+                            <p class="text-gray-500 text-xs mt-3">Completed professional training focusing on core web
+                                technologies, full-stack principles, and practical project deployment.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Experience Content (Updated titles/dates, removed Junior) -->
+                <div id="experience" class="resume-content hidden grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div class="space-y-8">
+                        <div class="card-bg p-6 rounded-xl border-l-4 border-violet-500">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-semibold">Full Stack Developer</h3>
+                                <span class="text-sm text-violet-400 bg-violet-900/50 px-3 py-1 rounded-full">
+                                    </span>
+                            </div>
+                            <p class="text-gray-400 text-sm">Freelance & Contract Work</p>
+                            <p class="text-gray-500 text-xs mt-3">Delivering complete, customized web solutions for
+                                clients, managing projects from initial design to final deployment, with a core focus on
+                                user experience.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Content (Removed Backend, updated tools) -->
+                <div id="skills" class="resume-content hidden grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div class="space-y-6">
+                        <h3 class="text-xl font-semibold text-violet-400">Frontend & UI/UX Expertise</h3>
+                        <p class="text-gray-400">HTML5, CSS3, JavaScript (ES6+), React.js, Vue.js, Angular, Tailwind
+                            CSS, Bootstrap, Responsive Design.</p>
+
+                        <h3 class="text-xl font-semibold text-violet-400 mt-6">Application & Hosting</h3>
+                        <p class="text-gray-400">Web Application Architecture, REST API Consumption, Cloud Hosting
+                            (Firebase/AWS/Azure).</p>
+
+                        <h3 class="text-xl font-semibold text-violet-400 mt-6">Tools & Version Control</h3>
+                        <p class="text-gray-400">VS Code, Git/GitHub.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <header class="section-header text-center mx-auto">
+            <p class="text-sm font-medium text-violet-400 mb-2">CONTACT</p>
+            <h2 class="text-4xl font-bold">Let's Work Together!</h2>
+        </header>
+
+        <div class="mt-10 flex flex-col lg:flex-row gap-12 card-bg p-8 rounded-xl">
+
+            <!-- Contact Info Card (Left) -->
+            <div class="lg:w-1/3 p-6 rounded-xl bg-[#1f1f1f] shadow-inner border border-[#333]">
+                <img src="pic.png" alt="">
+                <h3 class="text-2xl font-bold mb-2">Gbadegeshin Nifemi Ayomide</h3>
+                <p class="text-violet-400 font-medium mb-4">Full Stack Web Developer</p>
+                <p class="text-gray-400 mb-6">Let's discuss your project! I respond quickly to messages and emails.</p>
+
+                <p class="text-sm text-gray-300 flex items-center mb-2">
+                    <i data-lucide="phone" class="w-4 h-4 mr-3 text-violet-400"></i>
+                    +234 808 614 3536
+                </p>
+                <!-- Direct WhatsApp Link -->
+                <a href="https://wa.me/2348086143536" target="_blank"
+                    class="text-sm text-gray-300 flex items-center mb-4 transition hover:text-green-400">
+                    <i data-lucide="message-square" class="w-4 h-4 mr-3 text-green-500"></i>
+                    Message me directly on WhatsApp
+                </a>
+
+                <!-- Updated Email Address -->
+                <p class="text-sm text-gray-300 flex items-center mb-4">
+                    <i data-lucide="mail" class="w-4 h-4 mr-3 text-violet-400"></i>
+                    nifemiabraham945@gmail.com
+                </p>
+
+                <!-- Social Icons -->
+                <div class="flex space-x-4 mt-6">
+                    <span class="text-sm font-medium text-gray-400 hidden lg:inline">FIND ME:</span>
+                    <a href="https://wa.me/2348086143536" target="_blank"
+                        class="w-10 h-10 flex items-center justify-center rounded-full bg-green-600 border border-[#333] hover:bg-green-700 transition"
+                        title="WhatsApp"><i data-lucide="message-square" class="w-5 h-5 text-white"></i></a>
+                    <a href="https://github.com/niffy-blip" target="_blank"
+                        class="w-10 h-10 flex items-center justify-center rounded-full bg-[#262626] border border-[#333] hover:bg-violet-600 transition"
+                        title="GitHub"><i data-lucide="github" class="w-5 h-5 text-gray-300"></i></a>
+                </div>
+            </div>
+
+            <!-- Contact Form (Right) -->
+            <div class="lg:w-2/3 p-6">
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-400 mb-2">YOUR NAME</label>
+                            <input type="text" id="name" name="name"
+                                class="w-full p-3 rounded-lg bg-[#1f1f1f] border border-[#333] focus:border-violet-500 focus:ring-violet-500 outline-none text-gray-100"
+                                placeholder="Enter your name" required>
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-400 mb-2">PHONE NUMBER</label>
+                            <input type="tel" id="phone" name="phone"
+                                class="w-full p-3 rounded-lg bg-[#1f1f1f] border border-[#333] focus:border-violet-500 focus:ring-violet-500 outline-none text-gray-100"
+                                value="08086143536" placeholder="Enter your phone number">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-400 mb-2">EMAIL</label>
+                        <input type="email" id="email" name="email"
+                            class="w-full p-3 rounded-lg bg-[#1f1f1f] border border-[#333] focus:border-violet-500 focus:ring-violet-500 outline-none text-gray-100"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-400 mb-2">SUBJECT</label>
+                        <input type="text" id="subject" name="subject"
+                            class="w-full p-3 rounded-lg bg-[#1f1f1f] border border-[#333] focus:border-violet-500 focus:ring-violet-500 outline-none text-gray-100"
+                            placeholder="Enter subject">
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-400 mb-2">YOUR MESSAGE</label>
+                        <textarea id="message" name="message" rows="4"
+                            class="w-full p-3 rounded-lg bg-[#1f1f1f] border border-[#333] focus:border-violet-500 focus:ring-violet-500 outline-none text-gray-100"
+                            placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full py-3 px-4 bg-violet-600 hover:bg-violet-700 text-white font-bold rounded-lg transition duration-200 shadow-lg shadow-violet-900/50">
+                        SEND MESSAGE <i data-lucide="send" class="w-4 h-4 ml-2 inline-block"></i>
+                    </button>
+                    <p id="form-message" class="text-center text-sm mt-3 text-gray-400"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-t border-[#333] text-center">
+        <p class="text-sm text-gray-500">&copy; 2025 Gbadegeshin Nifemi Ayomide. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Script to render Lucide icons and handle form submission & tab switching -->
+    <script>
+        // Renders all lucide icons on the page
+        lucide.createIcons();
+
+        // Simple form submission handler (non-functional for real email sending in this single file)
+        document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const formMessage = document.getElementById('form-message');
+            formMessage.textContent = 'Thank you for your message! This form handler is simulated.';
+            formMessage.classList.remove('text-gray-400', 'text-red-500');
+            formMessage.classList.add('text-green-500');
+            // This is where you would typically make an AJAX request to a serverless function to send the email
+            this.reset();
+            setTimeout(() => {
+                formMessage.textContent = '';
+                formMessage.classList.remove('text-green-500');
+            }, 5000);
+        });
+
+        // Function to handle Resume Tab Switching
+        function showResumeContent(tabId) {
+            // Hide all content blocks
+            document.querySelectorAll('.resume-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // Deactivate all buttons
+            document.querySelectorAll('.tab-button').forEach(button => {
+                button.classList.remove('active', 'border-violet-500', 'text-violet-400');
+                button.classList.add('border-transparent', 'text-gray-400');
+            });
+
+            // Show the selected content block
+            document.getElementById(tabId).classList.remove('hidden');
+
+            // Activate the corresponding button
+            const activeTab = document.querySelector(`[onclick="showResumeContent('${tabId}')"]`);
+            if (activeTab) {
+                activeTab.classList.add('active', 'border-violet-500', 'text-violet-400');
+                activeTab.classList.remove('border-transparent', 'text-gray-400');
+            }
+        }
+
+        // Ensure only the education tab is shown on load
+        window.onload = () => lucide.createIcons() && showResumeContent('education');
+
+    </script>
+</body>
+
+</html>
